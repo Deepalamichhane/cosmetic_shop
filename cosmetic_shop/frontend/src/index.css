@@ -1,0 +1,12 @@
+@import "tailwindcss";
+
+@theme {
+  --color-beauty-pink: #FDF2F8;
+  --color-beauty-rose: #FBCFE8;
+  --color-beauty-charcoal: #334155;
+  --color-beauty-sage: #F1F5F9;
+}
+
+body {
+  @apply bg-white text-beauty-charcoal antialiased;
+}
